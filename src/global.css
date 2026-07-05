@@ -1,0 +1,93 @@
+@import "tailwindcss";
+@import "uniwind";
+
+@import "heroui-native/styles";
+
+/* End-user path: heroui-native lives in the project's node_modules, one
+   level up from this src/global.css file. */
+@source '../node_modules/heroui-native/lib';
+
+/* Dark-only, high-contrast palette (neutral grays, bright statuses with dark
+   text on them). Both variants get the SAME values so the app can never render
+   a light theme, whatever the system reports. Keep the two blocks identical. */
+@layer theme {
+  @variant light {
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.99 0 0);
+    --muted: oklch(0.78 0 0);
+
+    --surface: oklch(0.205 0 0);
+    --surface-foreground: oklch(0.99 0 0);
+    --surface-secondary: oklch(0.24 0 0);
+    --surface-secondary-foreground: oklch(0.99 0 0);
+    --surface-tertiary: oklch(0.27 0 0);
+    --surface-tertiary-foreground: oklch(0.99 0 0);
+
+    --overlay: oklch(0.21 0 0);
+    --overlay-foreground: oklch(0.99 0 0);
+
+    --default: oklch(0.29 0 0);
+    --default-foreground: oklch(0.99 0 0);
+
+    --accent: oklch(0.7 0.19 255);
+    --accent-foreground: oklch(0.13 0 0);
+
+    --field-background: oklch(0.21 0 0);
+    --field-foreground: oklch(0.99 0 0);
+    --field-placeholder: var(--muted);
+
+    --success: oklch(0.76 0.19 151);
+    --success-foreground: oklch(0.13 0 0);
+    --warning: oklch(0.83 0.14 76);
+    --warning-foreground: oklch(0.13 0 0);
+    --danger: oklch(0.68 0.21 25);
+    --danger-foreground: oklch(0.13 0 0);
+
+    --segment: oklch(0.32 0 0);
+    --segment-foreground: oklch(0.99 0 0);
+
+    --border: oklch(0.32 0 0);
+    --separator: oklch(0.32 0 0);
+    --link: oklch(0.99 0 0);
+  }
+
+  @variant dark {
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.99 0 0);
+    --muted: oklch(0.78 0 0);
+
+    --surface: oklch(0.205 0 0);
+    --surface-foreground: oklch(0.99 0 0);
+    --surface-secondary: oklch(0.24 0 0);
+    --surface-secondary-foreground: oklch(0.99 0 0);
+    --surface-tertiary: oklch(0.27 0 0);
+    --surface-tertiary-foreground: oklch(0.99 0 0);
+
+    --overlay: oklch(0.21 0 0);
+    --overlay-foreground: oklch(0.99 0 0);
+
+    --default: oklch(0.29 0 0);
+    --default-foreground: oklch(0.99 0 0);
+
+    --accent: oklch(0.7 0.19 255);
+    --accent-foreground: oklch(0.13 0 0);
+
+    --field-background: oklch(0.21 0 0);
+    --field-foreground: oklch(0.99 0 0);
+    --field-placeholder: var(--muted);
+
+    --success: oklch(0.76 0.19 151);
+    --success-foreground: oklch(0.13 0 0);
+    --warning: oklch(0.83 0.14 76);
+    --warning-foreground: oklch(0.13 0 0);
+    --danger: oklch(0.68 0.21 25);
+    --danger-foreground: oklch(0.13 0 0);
+
+    --segment: oklch(0.32 0 0);
+    --segment-foreground: oklch(0.99 0 0);
+
+    --border: oklch(0.32 0 0);
+    --separator: oklch(0.32 0 0);
+    --link: oklch(0.99 0 0);
+  }
+}
